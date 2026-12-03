@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Learn More</title>
+         <link rel="stylesheet" href="style.css">
+        <meta name="author" content="Alicia Mulholland">
+        <meta name="description" content="Contact form">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <h1>Learn More</h1>
+        <a href="index.html">Home</a> |
+        <a href="history.html">History</a> |
+        <a href="contact.html">Learn More</a>
+        <hr>
+        <p>Contact us to learn more!</p>
+        <form>
+            <label for="Name">Enter your name:</label>
+            <input type="text" name="Name" id="Name">
+            <br>
+            <label for="Email">Enter your email:</label>
+            <input type="text" id="Email" name="Email">
+            <br>
+            <label for="Art">Art</label>
+            <input type="checkbox" id="Art" name="learn" value="Art" onclick="myFunction()">
+            <br> 
+            <label for="Dance">Dance</label>
+            <input type="checkbox" id="Dance" name="learn" value="Dance" onclick="myFunction()">
+            <br>
+            <label for="Michif">Michif</label>
+            <input type="checkbox" id="Michif" name="learn" value="Michif" onclick="myFunction()">
+            <br>
+            <label for="Louis Riel">Louis Riel</label>
+            <input type="checkbox" id="Louis Riel" name="learn" value="Louis Riel" onclick="myFunction()">
+            <br>
+            <label for="Fur Trade">Fur Trade</label>
+            <input type="checkbox" id="Fur Trade" name="learn" value="Fur Trade" onclick="myFunction()">
+            <br>
+            <label for="Self-Government">Self-Government</label>
+            <input type="checkbox" id="Self-Government" name="learn" value="Self-Government" onclick="myFunction()">
+            <br>
+            <label for="Red River Resistance">Red River Resistance</label>
+            <input type="checkbox" id="Red River Resistance" name="learn" value="Red River Resistance" onclick="myFunction()">
+            <br>
+            <label for="Comments">Leave a comment:</label>
+            <textarea name="Comments" id="Comments"></textarea>
+            <br>
+            <input type="button" value="Submit" onclick="show()">
+            <button type="reset">Clear</button>
+            <p id="result"></p>
+            <p id="text" style="display:none">Check your inbox!</p>
+        </form>
+
+        <script src="script.js"></script>
+    </body>
+</html>
